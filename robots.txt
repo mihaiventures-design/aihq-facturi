@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://facturi.aihq.ro/sitemap.xml
